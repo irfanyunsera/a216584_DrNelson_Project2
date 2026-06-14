@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "867925715592",
+    "project_id": "transitmate-12c9e",
+    "storage_bucket": "transitmate-12c9e.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:867925715592:android:da7659beca52b9edea4d3d",
+        "android_client_info": {
+          "package_name": "com.example.a216584_drnelson_project2"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyDeMkd0BwoQHlJXyJnx5T6KUezoQh-uHDc"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
